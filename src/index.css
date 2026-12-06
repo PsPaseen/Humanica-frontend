@@ -12,6 +12,10 @@
   --accent-bg: #e6f1fb;
   --danger: #a32d2d;
   --danger-bg: #fcebeb;
+  --warning: #854f0b;
+  --warning-bg: #faeeda;
+  --success: #27500a;
+  --success-bg: #eaf3de;
   --radius: 8px;
 
   font-family: system-ui, 'Segoe UI', 'Noto Sans Thai', Tahoma, sans-serif;
@@ -38,9 +42,24 @@
     --accent-bg: rgba(55, 138, 221, 0.18);
     --danger: #f09595;
     --danger-bg: rgba(226, 75, 74, 0.16);
+    --warning: #fac775;
+    --warning-bg: rgba(239, 159, 39, 0.16);
+    --success: #c0dd97;
+    --success-bg: #27500a;
   }
 }
 
 body {
   margin: 0;
+}
+
+select {
+  font: inherit;
+  font-size: 14px;
+  height: 34px;
+  padding: 0 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text-strong);
 }

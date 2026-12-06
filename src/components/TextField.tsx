@@ -1,8 +1,8 @@
-import { useState, type ComponentProps } from 'react'
+import { useState, type ComponentProps, type ReactNode } from 'react'
 import './TextField.css'
 
 type Props = ComponentProps<'input'> & {
-  label: string
+  label: ReactNode
   error?: string
 }
 
